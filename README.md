@@ -1,8 +1,12 @@
 # Free Claude Skills, made from great talks
 
+> Skills that make Claude think like Karpathy, Hickey, Munger and more. Free, credited, one `SKILL.md` each.
+
+⭐ **If this is useful, star the repo** so more people can find it.
+
 Free skills for Claude, each built from one talk or video. A skill here is not a summary. It keeps the speaker's values, do's and don'ts, red flags and way of thinking, and each story is turned into a rule you can reuse.
 
-They were made with [ReelRead](https://reelread.tech), a video-to-skill tool: paste a YouTube link, get a `SKILL.md` that makes Claude think the way the speaker does.
+They were made with [ReelRead](https://reelread.tech/?utm_source=github&utm_medium=readme), a video-to-skill tool: paste a YouTube link, get a `SKILL.md` that makes Claude think the way the speaker does.
 
 ## The skills
 
@@ -16,7 +20,7 @@ They were made with [ReelRead](https://reelread.tech), a video-to-skill tool: pa
 
 More are added as they pass our quality check.
 
-## Install a skill
+## Install a skill in 30 seconds
 
 **Claude Code:** copy a skill folder into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project):
 
@@ -31,8 +35,11 @@ Then ask Claude something the skill covers. It loads when the task matches the `
 
 ## Make your own from any video
 
-Go to [reelread.tech](https://reelread.tech), paste a YouTube link and download the `SKILL.md`.
+Go to [ReelRead](https://reelread.tech/?utm_source=github&utm_medium=readme), paste a YouTube link and download the `SKILL.md`.
 
 ## Credit and takedown
 
 Every idea belongs to the original speaker. Each skill links its source talk and is an interpretation, not a transcript or an endorsement. If you are a speaker or rights holder and want a skill changed or removed, open an issue and it will be taken down.
+
+---
+Made with [ReelRead](https://reelread.tech/?utm_source=github&utm_medium=readme): paste a YouTube link, get a Claude skill.
