@@ -18,6 +18,7 @@ They were made with [ReelRead](https://reelread.tech/?utm_source=github&utm_medi
 | [master-human-misjudgment-and-incentives](skills/master-human-misjudgment-and-incentives/SKILL.md) | Charlie Munger, [The Psychology of Human Misjudgment](https://www.youtube.com/watch?v=b6ZJnk2i2lM) | Diagnosing failures caused by incentives and bias |
 | [manage-small-business-finances-and-budgeting](skills/manage-small-business-finances-and-budgeting/SKILL.md) | Cliff Ennico, [Starting a Small Business, Part 5](https://www.youtube.com/watch?v=1N47MaGpJAM) | Pricing, startup budgets and break-even |
 | [choose-your-path-to-entrepreneurial-income](skills/choose-your-path-to-entrepreneurial-income/SKILL.md) | Cliff Ennico, [Four Paths to Entrepreneurial Success](https://www.youtube.com/watch?v=f52KnX_vc0M) | Choosing between starting, buying, franchising or joining a startup |
+| [work-with-ai-like-a-coworker](skills/work-with-ai-like-a-coworker/SKILL.md) | AI Edge, [Claude's Creator: How the Top 0.1% Use AI](https://www.youtube.com/watch?v=ieCjJKl5TOU) | Getting better results from AI: briefs, risks, proof and memory |
 
 More are added as they pass our quality check.
 
