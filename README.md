@@ -20,6 +20,7 @@ They were made with [ReelRead](https://reelread.tech/?utm_source=github&utm_medi
 | [choose-your-path-to-entrepreneurial-income](skills/choose-your-path-to-entrepreneurial-income/SKILL.md) | Cliff Ennico, [Four Paths to Entrepreneurial Success](https://www.youtube.com/watch?v=f52KnX_vc0M) | Choosing between starting, buying, franchising or joining a startup |
 | [work-with-ai-like-a-coworker](skills/work-with-ai-like-a-coworker/SKILL.md) | AI Edge, [Claude's Creator: How the Top 0.1% Use AI](https://www.youtube.com/watch?v=ieCjJKl5TOU) | Getting better results from AI: briefs, risks, proof and memory |
 | [run-a-proactive-chief-of-staff-agent](skills/run-a-proactive-chief-of-staff-agent/SKILL.md) | Karan Ahuja (Anthropic) with Peter Yang, [I Lead Claude Duet. Here Are My 10 Favorite Use Cases](https://www.youtube.com/watch?v=0mBU9pch-SI) | Setting up a morning digest or personal agent that pings less and drafts more |
+| [build-agent-skills](skills/build-agent-skills/SKILL.md) | Barry Zhang and Mahesh Murag (Anthropic), [Don't Build Agents, Build Skills Instead](https://www.youtube.com/watch?v=CEvIs9y1uog) | Writing or reviewing a skill, or choosing between a new agent and a new skill |
 
 More are added as they pass our quality check.
 
